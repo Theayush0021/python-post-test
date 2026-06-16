@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Raju",
+        "age": 20,
+        "city": "Bhopal",
+        "course": "Python",
+        "marks": 85
+    },
+    {
+        "name": "Bhim",
+        "age": 21,
+        "city": "Indore",
+        "course": "Java",
+        "marks": 72
+    },
+    {
+        "name": "Kaliya",
+        "age": 19,
+        "city": "Pune",
+        "course": "C++",
+        "marks": 65
+    },
+    {
+        "name": "laduu",
+        "age": 22,
+        "city": "Nagpur",
+        "course": "Data Science",
+        "marks": 90
+    }
+]
